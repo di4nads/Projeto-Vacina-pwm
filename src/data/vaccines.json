@@ -1,0 +1,245 @@
+[
+  {
+    "campos": {
+      "id": 1,
+      "nome": "BCG",
+      "idade/meses recomendados": "Ao nascer",
+      "doenças que previne": [
+        "Tuberculose grave",
+        "Meningite tuberculosa",
+        "Tuberculose miliar"
+      ],
+      "número de doses": 1,
+      "onde tomar": "UBS / Posto de Saúde",
+      "observações": "Dose única aplicada nas primeiras horas ou dias de vida. Importante manter o cartão de vacina atualizado."
+    },
+    "tipo": {
+      "id": "number",
+      "nome": "string",
+      "idade/meses recomendados": "string",
+      "doenças que previne": "array",
+      "número de doses": "number",
+      "onde tomar": "string",
+      "observações": "string"
+    },
+    "descricao": "Vacina que protege recém-nascidos contra as formas graves de tuberculose."
+  },
+  {
+    "campos": {
+      "id": 2,
+      "nome": "Hepatite B",
+      "idade/meses recomendados": "Ao nascer",
+      "doenças que previne": [
+        "Hepatite B",
+        "Infecção hepática crônica"
+      ],
+      "número de doses": 3,
+      "onde tomar": "UBS / Maternidade",
+      "observações": "A primeira dose deve ser aplicada nas primeiras 12 horas de vida. O esquema completo inclui 3 doses no calendário básico."
+    },
+    "tipo": {
+      "id": "number",
+      "nome": "string",
+      "idade/meses recomendados": "string",
+      "doenças que previne": "array",
+      "número de doses": "number",
+      "onde tomar": "string",
+      "observações": "string"
+    },
+    "descricao": "Vacina neonatal que evita a transmissão vertical e doenças hepáticas graves."
+  },
+  {
+    "campos": {
+      "id": 3,
+      "nome": "Pentavalente",
+      "idade/meses recomendados": "2 meses",
+      "doenças que previne": [
+        "Difteria",
+        "Tétano",
+        "Coqueluche",
+        "Hepatite B",
+        "Haemophilus influenzae tipo b"
+      ],
+      "número de doses": 3,
+      "onde tomar": "UBS / Posto de Saúde",
+      "observações": "Série em 3 doses: 2, 4 e 6 meses. Mantém a proteção contra várias doenças bacterianas graves."
+    },
+    "tipo": {
+      "id": "number",
+      "nome": "string",
+      "idade/meses recomendados": "string",
+      "doenças que previne": "array",
+      "número de doses": "number",
+      "onde tomar": "string",
+      "observações": "string"
+    },
+    "descricao": "Vacina combinada que cobre cinco agentes infecciosos importantes na infância."
+  },
+  {
+    "campos": {
+      "id": 4,
+      "nome": "VIP (Poliomielite)",
+      "idade/meses recomendados": "2 meses",
+      "doenças que previne": [
+        "Poliomielite"
+      ],
+      "número de doses": 3,
+      "onde tomar": "UBS / Posto de Saúde",
+      "observações": "Vacina injetável contra a pólio. O esquema do SUS inclui 3 doses na infância e reforços posteriores."
+    },
+    "tipo": {
+      "id": "number",
+      "nome": "string",
+      "idade/meses recomendados": "string",
+      "doenças que previne": "array",
+      "número de doses": "number",
+      "onde tomar": "string",
+      "observações": "string"
+    },
+    "descricao": "Proteção contra paralisia infantil por poliovírus."
+  },
+  {
+    "campos": {
+      "id": 5,
+      "nome": "Rotavírus",
+      "idade/meses recomendados": "2 meses",
+      "doenças que previne": [
+        "Diarreia grave por rotavírus"
+      ],
+      "número de doses": 2,
+      "onde tomar": "UBS / Posto de Saúde",
+      "observações": "Vacina oral em 2 doses: 2 e 4 meses. Importante para reduzir hospitalizações por diarreia."
+    },
+    "tipo": {
+      "id": "number",
+      "nome": "string",
+      "idade/meses recomendados": "string",
+      "doenças que previne": "array",
+      "número de doses": "number",
+      "onde tomar": "string",
+      "observações": "string"
+    },
+    "descricao": "Vacina que protege contra as formas graves de gastroenterite viral."
+  },
+  {
+    "campos": {
+      "id": 6,
+      "nome": "Meningocócica C",
+      "idade/meses recomendados": "3 meses",
+      "doenças que previne": [
+        "Meningite meningocócica C",
+        "Septicemia"
+      ],
+      "número de doses": 2,
+      "onde tomar": "UBS / Posto de Saúde",
+      "observações": "Esquema inicial em 3 e 5 meses, mais reforço aos 12 meses. Protege contra meningite bacteriana agressiva."
+    },
+    "tipo": {
+      "id": "number",
+      "nome": "string",
+      "idade/meses recomendados": "string",
+      "doenças que previne": "array",
+      "número de doses": "number",
+      "onde tomar": "string",
+      "observações": "string"
+    },
+    "descricao": "Vacina contra meningite grave causada pelo sorogrupo C."
+  },
+  {
+    "campos": {
+      "id": 7,
+      "nome": "Tríplice Viral",
+      "idade/meses recomendados": "12 meses",
+      "doenças que previne": [
+        "Sarampo",
+        "Caxumba",
+        "Rubéola"
+      ],
+      "número de doses": 2,
+      "onde tomar": "UBS / Posto de Saúde",
+      "observações": "Primeira dose aos 12 meses e reforço aos 15 meses ou 4 anos, conforme calendário. Essencial para evitar surtos."
+    },
+    "tipo": {
+      "id": "number",
+      "nome": "string",
+      "idade/meses recomendados": "string",
+      "doenças que previne": "array",
+      "número de doses": "number",
+      "onde tomar": "string",
+      "observações": "string"
+    },
+    "descricao": "Vacina combinada para proteção contra três doenças virais altamente contagiosas."
+  },
+  {
+    "campos": {
+      "id": 8,
+      "nome": "Febre Amarela",
+      "idade/meses recomendados": "9 meses",
+      "doenças que previne": [
+        "Febre amarela"
+      ],
+      "número de doses": 2,
+      "onde tomar": "UBS / Posto de Saúde",
+      "observações": "Primeira dose aos 9 meses no calendário público. Reforço aos 4 anos em áreas endêmicas ou conforme orientação local."
+    },
+    "tipo": {
+      "id": "number",
+      "nome": "string",
+      "idade/meses recomendados": "string",
+      "doenças que previne": "array",
+      "número de doses": "number",
+      "onde tomar": "string",
+      "observações": "string"
+    },
+    "descricao": "Vacina para proteção contra a febre amarela em áreas de risco."
+  },
+  {
+    "campos": {
+      "id": 9,
+      "nome": "Influenza",
+      "idade/meses recomendados": "6 meses",
+      "doenças que previne": [
+        "Gripe (Influenza)"
+      ],
+      "número de doses": 1,
+      "onde tomar": "UBS / Posto de Saúde",
+      "observações": "Vacina anual, aplicada todo ano antes do período de maior circulação do vírus. Indispensável para bebês a partir de 6 meses."
+    },
+    "tipo": {
+      "id": "number",
+      "nome": "string",
+      "idade/meses recomendados": "string",
+      "doenças que previne": "array",
+      "número de doses": "number",
+      "onde tomar": "string",
+      "observações": "string"
+    },
+    "descricao": "Vacina anual contra os principais vírus da gripe."
+  },
+  {
+    "campos": {
+      "id": 10,
+      "nome": "HPV",
+      "idade/meses recomendados": "9 anos",
+      "doenças que previne": [
+        "Infecções por HPV",
+        "Câncer cervical",
+        "Câncer de pênis",
+        "Câncer de orofaringe"
+      ],
+      "número de doses": 2,
+      "onde tomar": "UBS / Posto de Saúde",
+      "observações": "Aplicada em 2 doses para meninas e meninos entre 9 e 14 anos. Protege contra vários tipos de câncer relacionados ao HPV."
+    },
+    "tipo": {
+      "id": "number",
+      "nome": "string",
+      "idade/meses recomendados": "string",
+      "doenças que previne": "array",
+      "número de doses": "number",
+      "onde tomar": "string",
+      "observações": "string"
+    },
+    "descricao": "Vacina que previne infecções pelo papilomavírus humano e cânceres associados."
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "BabyDose",
+    "slug": "babydose",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.babydose.app"
+    },
+
+    "android": {
+      "package": "com.babydose.app"
+    },
+
+    "web": {},
+
+    "plugins": []
+  }
+}
